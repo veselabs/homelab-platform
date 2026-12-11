@@ -12,7 +12,7 @@ bootstrap-cilium:
         cilium --repo https://helm.cilium.io \
         --namespace kube-system \
         --set kubeProxyReplacement=true \
-        --set k8sServiceHost=api.kubernetes.homelab.veselabs.com \
+        --set k8sServiceHost=api.k8s.home.veselabs.com \
         --set k8sServicePort=6443 \
         --wait
 

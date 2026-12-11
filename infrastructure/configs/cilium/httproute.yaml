@@ -7,7 +7,7 @@ spec:
   parentRefs:
     - name: gateway
       namespace: kube-system
-  hostnames: [hubble.homelab.veselabs.com]
+  hostnames: [hubble.home.veselabs.com]
   rules:
     - backendRefs:
         - name: hubble-ui
