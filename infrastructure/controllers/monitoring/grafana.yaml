@@ -22,7 +22,7 @@ spec:
         parentRefs:
           - name: gateway
             namespace: kube-system
-        hostnames: [grafana.homelab.veselabs.com]
+        hostnames: [grafana.home.veselabs.com]
 
     sidecar:
       alerts:

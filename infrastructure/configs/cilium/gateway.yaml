@@ -13,7 +13,7 @@ spec:
     - name: http-apex
       protocol: HTTP
       port: 80
-      hostname: "homelab.veselabs.com"
+      hostname: "home.veselabs.com"
       allowedRoutes:
         namespaces:
           from: All
@@ -21,7 +21,7 @@ spec:
     - name: http-wildcard
       protocol: HTTP
       port: 80
-      hostname: "*.homelab.veselabs.com"
+      hostname: "*.home.veselabs.com"
       allowedRoutes:
         namespaces:
           from: All
@@ -29,23 +29,23 @@ spec:
     - name: https-apex
       protocol: HTTPS
       port: 443
-      hostname: "homelab.veselabs.com"
+      hostname: "home.veselabs.com"
       allowedRoutes:
         namespaces:
           from: All
       tls:
         mode: Terminate
         certificateRefs:
-          - name: homelab-veselabs-com-tls
+          - name: home-veselabs-com-tls
 
     - name: https-wildcard
       protocol: HTTPS
       port: 443
-      hostname: "*.homelab.veselabs.com"
+      hostname: "*.home.veselabs.com"
       allowedRoutes:
         namespaces:
           from: All
       tls:
         mode: Terminate
         certificateRefs:
-          - name: homelab-veselabs-com-tls
+          - name: home-veselabs-com-tls
